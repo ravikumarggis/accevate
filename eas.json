@@ -1,0 +1,73 @@
+// {
+//   "cli": {
+//     "version": ">= 16.19.3",
+//     "appVersionSource": "remote"
+//   },
+//   "build": {
+//     "development": {
+//       "developmentClient": true,
+//       "distribution": "internal"
+//     },
+//     "preview": {
+//       "distribution": "internal"
+//     },
+//     "production": {
+//       "autoIncrement": true
+//     }
+//   },
+//   "submit": {
+//     "production": {}
+//   }
+// }
+
+
+
+{
+  "cli": {
+    "version": ">= 16.0.1",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "preview": {
+      "android": {
+        "buildType": "apk",
+        "credentialsSource": "remote"
+      }
+    },
+    "production": {
+      "android": {
+        "buildType": "app-bundle"
+      }
+    }
+  }
+}
+
+
+// {
+//   "cli": {
+//     "version": ">= 16.0.1",
+//     "appVersionSource": "remote"
+//   },
+//   "build": {
+//     "development": {
+//       "developmentClient": true,
+//       "distribution": "internal",
+//       "credentialsSource": "local"
+//     },
+//     "preview": {
+//       "distribution": "internal",
+//       "autoIncrement": true,
+//       "credentialsSource": "local"
+//     },
+//     "production": {
+//       "credentialsSource": "local",
+//       "autoIncrement": true,
+//       "android": {
+//         "buildType": "apk"
+//       }
+//     }
+//   },
+//   "submit": {
+//     "production": {}
+//   }
+// }
